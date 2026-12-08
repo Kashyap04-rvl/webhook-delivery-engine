@@ -5,7 +5,7 @@ services:
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: admin
-      
+
       POSTGRES_DB: webhooks
     ports:
       - "5432:5432"
